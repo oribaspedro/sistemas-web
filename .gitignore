@@ -1,0 +1,12 @@
+node_modules/
+.idea/
+.vscode/
+build/
+temp/
+.env
+coverage
+orm.config.json
+dist
+
+uploads/*
+!uploads/.gitkeep
